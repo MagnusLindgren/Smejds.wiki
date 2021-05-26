@@ -42,8 +42,13 @@
 >Börja med att kolla på XXX
 >Använd XXX framework
 >
->### Tidsestimering: (h)
->XX h
+>### Svårighetsgrad: (☆)
+>Antal ☆ anger svårighetsgrad.
+> 1 ☆ = Lätt 
+> 2 ☆ = Ganska lätt
+> 3 ☆ = Medel svår
+> 4 ☆ = Svår
+> 5 ☆ = Skojar du eller?
 
 # Bug Rapport
 > ### Hur kan man återskapa buggen:
