@@ -42,11 +42,12 @@
 >
 >### Svårighetsgrad: (☆)
 >Antal ☆ anger svårighetsgrad.
-> 1 ☆ = Lätt 
-> 2 ☆ = Ganska lätt
-> 3 ☆ = Medel svår
-> 4 ☆ = Svår
-> 5 ☆ = Skojar du eller?
+> * 1 ☆ = Lätt 
+> * 2 ☆ = Ganska lätt
+> * 3 ☆ = Medel svår
+> * 4 ☆ = Svår
+> * 5 ☆ = Skojar du eller?
+> * ☠⠀ = Vafan!! (Boss level svår!)
 
 # Bug Rapport
 > ### Hur kan man återskapa buggen:
