@@ -24,8 +24,6 @@
 
 * Relevanta test (automatiska/manuella) skrivna och godkända (har gått genom ok)​
 
-* Relevant dokumentation producerad/uppdaterad​
-
 * Genomgång (Review) av all kod/dokumentation klar​
 
 * Är mergat till sprintbranchen​
