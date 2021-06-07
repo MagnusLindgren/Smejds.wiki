@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/847094633175318578/851456400256663552/ChatApp_CR_Schema.png)
